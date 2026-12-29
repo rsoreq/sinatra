@@ -64,4 +64,4 @@ gem 'webrick'
 # https://github.com/protocolbuffers/protobuf/issues/11935
 java    = %w(jruby truffleruby).include?(RUBY_ENGINE)
 aarch64 = RbConfig::CONFIG["target_cpu"] == 'aarch64'
-gem 'sass-embedded', '~> 1.54' unless java && aarch64
+gem 'sass-embedded', '~> 2.0' unless java && aarch64
